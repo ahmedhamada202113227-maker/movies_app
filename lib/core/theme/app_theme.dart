@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:movies_app/core/utils/app_colors.dart';
 
-class Apptheme {
-  AppColors AppColors;
-  Apptheme({required this.appColorsTheme});
+import '../utils/app_styles.dart';
+
+class AppTheme {
+  AppColorsTheme appColorsTheme;
+  AppTheme({required this.appColorsTheme});
 
   // scaffold 👍
   // bottom nav bar 👍
