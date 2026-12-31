@@ -58,8 +58,8 @@ class AppTheme {
       displaySmall: AppStyles.medium14.copyWith(color: appColorsTheme.mainTxt),
 
       bodyLarge: AppStyles.medium12.copyWith(color: appColorsTheme.mainTxt),
-      // bodyMedium: AppStyles.semiBold24.copyWith(color: appColorsGemini.mainTxt),
-      // bodySmall: AppStyles.semiBold24.copyWith(color: appColorsGemini.mainTxt),
+      bodyMedium: AppStyles.medium36.copyWith(color: appColorsTheme.mainTxt),
+      bodySmall: AppStyles.medium32.copyWith(color: appColorsTheme.mainTxt),
 
       // labelLarge: AppStyles.semiBold24.copyWith(color: appColorsGemini.mainTxt),
       // labelMedium: AppStyles.semiBold24.copyWith(
@@ -142,7 +142,7 @@ class AppTheme {
     textButtonTheme: TextButtonThemeData(
       style: ButtonStyle(
         backgroundColor: WidgetStatePropertyAll(appColorsTheme.mainColor),
-        foregroundColor: WidgetStatePropertyAll(appColorsTheme.mainColor),
+        foregroundColor: WidgetStatePropertyAll(appColorsTheme.mainTxt),
         side: WidgetStatePropertyAll(BorderSide(color: appColorsTheme.stroke)),
         shape: WidgetStatePropertyAll(
           ContinuousRectangleBorder(
@@ -194,7 +194,7 @@ class AppTheme {
       style: OutlinedButton.styleFrom(
         backgroundColor: appColorsTheme.background,
         foregroundColor: appColorsTheme.mainColor,
-        fixedSize: Size(.infinity, 54),
+        fixedSize: Size(.infinity, 40),
         iconSize: 20,
         shape: ContinuousRectangleBorder(
           borderRadius: BorderRadiusGeometry.circular(16),

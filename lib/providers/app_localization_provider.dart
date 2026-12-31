@@ -1,13 +1,13 @@
 import 'package:flutter/widgets.dart';
 
 class AppLocalizationProvider extends ChangeNotifier {
-  String defultAppLaguage = 'en';
+  String defaultAppLanguage = 'en';
 
   void changeAppLanguage(String language) {
-    if (defultAppLaguage == language) {
+    if (defaultAppLanguage == language) {
       return;
     }
-    defultAppLaguage = language;
+    defaultAppLanguage = language;
     notifyListeners();
   }
 }
