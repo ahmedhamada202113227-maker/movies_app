@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:movies_app/extensions/app_build_context_extension.dart';
 
-import '../../../../core/utils/app_assets.dart';
+import '../../../../../core/utils/app_assets.dart';
 import '../widgets/register_page_view_body.dart';
 
 class RegisterPageView extends StatelessWidget {

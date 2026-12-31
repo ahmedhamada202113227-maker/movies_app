@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../../../core/utils/app_assets.dart';
-import '../../../../extensions/app_build_context_extension.dart';
+import '../../../../../core/utils/app_assets.dart';
+import '../../../../../extensions/app_build_context_extension.dart';
 
 class ChooseLangOfApp extends StatelessWidget {
   const new({

@@ -6,8 +6,8 @@ import 'package:movies_app/shared/custom_text_button.dart';
 
 import 'package:movies_app/shared/custom_text_field.dart';
 
-import '../../../../core/utils/app_assets.dart';
-import '../../../../extensions/app_build_context_extension.dart';
+import '../../../../../core/utils/app_assets.dart';
+import '../../../../../extensions/app_build_context_extension.dart';
 
 class LoginPageViewBody extends StatefulWidget {
   const LoginPageViewBody({super.key});

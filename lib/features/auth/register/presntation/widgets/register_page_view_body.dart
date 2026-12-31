@@ -1,5 +1,5 @@
-import '../../../../core/utils/app_assets.dart';
-import '../../../../extensions/app_build_context_extension.dart';
+import '../../../../../core/utils/app_assets.dart';
+import '../../../../../extensions/app_build_context_extension.dart';
 
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';

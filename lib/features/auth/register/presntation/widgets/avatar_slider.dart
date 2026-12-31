@@ -1,8 +1,8 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/cupertino.dart';
 
-import '../../../../core/utils/app_assets.dart';
-import '../../../../extensions/app_build_context_extension.dart';
+import '../../../../../core/utils/app_assets.dart';
+import '../../../../../extensions/app_build_context_extension.dart';
 
 class AvatarSlider extends StatelessWidget {
   const AvatarSlider({
