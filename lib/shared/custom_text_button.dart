@@ -13,11 +13,9 @@ class CustomTextButton extends StatelessWidget {
     return TextButton(
       onPressed: onPressed,
       style: TextButton.styleFrom(
-        backgroundColor: context.appThemeProvider.themeMode.isDark
-            ? context.colorScheme.scrim
-            : context.colorScheme.shadow,
-        fixedSize: Size(.infinity, 54),
-        textStyle: context.textTheme.bodyMedium,
+        // foregroundColor: context.appThemeProvider.themeMode.isDark
+        //     ? context.colorScheme.scrim
+        //     : context.colorScheme.scrim,
       ),
       child: Text(
         txt,
@@ -25,7 +23,7 @@ class CustomTextButton extends StatelessWidget {
         style: context.textTheme.headlineLarge!.copyWith(
           fontSize: 18,
           color: context.appThemeProvider.themeMode.isDark
-              ? context.colorScheme.shadow
+              ? context.colorScheme.scrim
               : context.colorScheme.scrim,
         ),
       ),
