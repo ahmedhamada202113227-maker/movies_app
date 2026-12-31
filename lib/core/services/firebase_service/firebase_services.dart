@@ -4,7 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 
 import '../../errors/custom_exception.dart';
 
-abstract class FirebaseAuthServices {
+class FirebaseAuthServices {
   Future<User> createNewAccount({
     required String name,
     required String email,
