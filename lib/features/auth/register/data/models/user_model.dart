@@ -1,5 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:movies_app/features/auth/register/domin/entites/user_entity.dart';
+
+import '../../domain/entities/user_entity.dart';
 
 class UserModel extends UserEntity {
   UserModel({
@@ -9,7 +10,7 @@ class UserModel extends UserEntity {
     required super.userPhone,
   });
 
-  factory UserModel.fromJson(User user) {
+  factory UserModel.fromFirebaseAuth(User user) {
     return UserModel(
       userName: user.displayName ?? '',
       userEmail: user.email ?? '',
