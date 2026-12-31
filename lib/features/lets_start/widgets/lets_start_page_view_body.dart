@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:gap/gap.dart';
+import 'package:movies_app/core/utils/app_routes.dart';
 import 'package:movies_app/extensions/app_padding.dart';
 import 'package:movies_app/shared/custom_text_button.dart';
 
@@ -52,6 +53,7 @@ class LetsStartPageViewBody extends StatelessWidget {
           CustomTextButton(
             onPressed: () {
               // todo : navigate to onboarding page
+              Navigator.pushNamed(context, AppRoutes.onboarding);
             },
             txt: context.appLocalizations!.lets_start_button,
           ),

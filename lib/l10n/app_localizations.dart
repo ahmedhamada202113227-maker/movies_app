@@ -215,6 +215,12 @@ abstract class AppLocalizations {
   /// **'Name'**
   String get text_field_name;
 
+  /// No description provided for @text_field_phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get text_field_phone;
+
   /// No description provided for @forget_password.
   ///
   /// In en, this message translates to:

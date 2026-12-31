@@ -73,6 +73,11 @@ class AppTheme {
     appBarTheme: AppBarThemeData(
       centerTitle: true,
       backgroundColor: appColorsTheme.transparent,
+      titleTextStyle: TextStyle(
+        color: appColorsTheme.mainColor,
+        fontSize: 20,
+        fontWeight: .w500,
+      ),
       actionsIconTheme: IconThemeData(color: appColorsTheme.mainTxt),
       //  actionsPadding:  EdgeInsets.only(right: 16) ,
       surfaceTintColor: appColorsTheme.transparent,
@@ -209,24 +214,24 @@ class AppTheme {
       filled: true,
       fillColor: appColorsTheme.inputs,
       hintStyle: TextStyle(
-        color: appColorsTheme.secTxt,
+        color: appColorsTheme.mainTxt,
         fontSize: 16,
-        fontWeight: .w300,
+        fontWeight: .w400,
       ),
-      contentPadding: EdgeInsets.zero,
+      contentPadding: EdgeInsets.symmetric(horizontal: 3),
       prefixIconColor: appColorsTheme.disable,
       suffixIconColor: appColorsTheme.disable,
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(12.0),
-        borderSide: BorderSide(color: appColorsTheme.stroke, width: 1),
+        borderSide: BorderSide(color: appColorsTheme.disable, width: 1),
       ),
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(12.0),
-        borderSide: BorderSide(color: appColorsTheme.stroke, width: 1),
+        borderSide: BorderSide(color: appColorsTheme.disable, width: 1),
       ),
       focusedBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(12.0),
-        borderSide: BorderSide(color: appColorsTheme.stroke, width: 2),
+        borderSide: BorderSide(color: appColorsTheme.disable, width: 2),
       ),
     ),
     // --------------------------------------------------------------------------

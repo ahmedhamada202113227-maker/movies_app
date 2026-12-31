@@ -69,6 +69,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get text_field_name => 'الاسم';
 
   @override
+  String get text_field_phone => 'رقم الهاتف';
+
+  @override
   String get forget_password => 'نسيت الباسورد؟';
 
   @override

@@ -12,19 +12,14 @@ class CustomTextButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextButton(
       onPressed: onPressed,
-      style: TextButton.styleFrom(
-        // foregroundColor: context.appThemeProvider.themeMode.isDark
-        //     ? context.colorScheme.scrim
-        //     : context.colorScheme.scrim,
-      ),
       child: Text(
         txt,
         textAlign: .center,
         style: context.textTheme.headlineLarge!.copyWith(
           fontSize: 18,
           color: context.appThemeProvider.themeMode.isDark
-              ? context.colorScheme.scrim
-              : context.colorScheme.scrim,
+              ? context.colorScheme.shadow
+              : context.colorScheme.shadow,
         ),
       ),
     );
@@ -42,7 +37,7 @@ class CustomButton extends StatelessWidget {
     return TextButton(
       onPressed: onPressed,
       style: TextButton.styleFrom(
-        fixedSize: Size(.infinity, 54),
+        fixedSize: Size(.infinity, 40),
         textStyle: context.textTheme.headlineSmall,
         foregroundColor: context.colorScheme.scrim,
       ),

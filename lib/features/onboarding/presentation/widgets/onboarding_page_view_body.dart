@@ -7,6 +7,6 @@ class OnboardingPageViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return OnboardingPageViewBuilder();
+    return OnboardingPageViewBodyBuilder();
   }
 }

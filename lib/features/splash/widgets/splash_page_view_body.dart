@@ -2,6 +2,7 @@ import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:movies_app/core/utils/app_assets.dart';
 
+import '../../../core/utils/app_routes.dart';
 import '../../../extensions/app_build_context_extension.dart';
 
 class SplashPageViewBody extends StatelessWidget {
@@ -33,8 +34,8 @@ class SplashPageViewBody extends StatelessWidget {
         ShakeY(
           delay: Duration(seconds: 4),
           onFinish: (direction) {
-            // todo : navigate to home screen
-            // Navigator.pushNamed(context, AppRoutes.home);
+            // todo : navigate to lets start screen
+            Navigator.pushNamed(context, AppRoutes.letsStart);
           },
           child: routeLogoAsset.image(
             width: context.width * 0.4,

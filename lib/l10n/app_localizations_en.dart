@@ -69,6 +69,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get text_field_name => 'Name';
 
   @override
+  String get text_field_phone => 'Phone';
+
+  @override
   String get forget_password => 'Forget Password ?';
 
   @override
