@@ -20,6 +20,7 @@
     "text_field_password": "Password",
     "text_field_confirm_password": "Confirm Password",
     "text_field_name": "Name",
+    "text_field_phone":"Phone",
     "forget_password": "Forget Password ?",
     "login_button": "Login",
     "dont_have_account": "Don’t Have Account ?",

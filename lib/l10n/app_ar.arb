@@ -20,6 +20,7 @@
     "text_field_password": "الباسورد",
     "text_field_confirm_password": "تأكيد الباسورد",
     "text_field_name": "الاسم",
+    "text_field_phone":"رقم الهاتف",
     "forget_password": "نسيت الباسورد؟",
     "login_button": "تسجيل الدخول",
     "dont_have_account": "مش عندك حساب؟",

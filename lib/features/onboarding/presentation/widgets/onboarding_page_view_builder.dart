@@ -7,15 +7,16 @@ import '../../../../extensions/app_padding.dart';
 import '../../../../shared/custom_text_button.dart';
 import '../../data/OnboardingModel.dart';
 
-class OnboardingPageViewBuilder extends StatefulWidget {
-  const OnboardingPageViewBuilder({super.key});
+class OnboardingPageViewBodyBuilder extends StatefulWidget {
+  const OnboardingPageViewBodyBuilder({super.key});
 
   @override
-  State<OnboardingPageViewBuilder> createState() =>
-      _OnboardingPageViewBuilderState();
+  State<OnboardingPageViewBodyBuilder> createState() =>
+      _OnboardingPageViewBodyBuilderState();
 }
 
-class _OnboardingPageViewBuilderState extends State<OnboardingPageViewBuilder> {
+class _OnboardingPageViewBodyBuilderState
+    extends State<OnboardingPageViewBodyBuilder> {
   List<OnboardingModel> get onboardingList =>
       OnboardingModel.getOnboardingList(context);
 
@@ -103,7 +104,7 @@ class _OnboardingPageViewBuilderState extends State<OnboardingPageViewBuilder> {
 
   void _onPageNext({required int index, required BuildContext context}) {
     if (index == onboardingList.length - 1) {
-      Navigator.pushReplacementNamed(context, AppRoutes.splash);
+      Navigator.pushReplacementNamed(context, AppRoutes.login);
     } else {
       controller.jumpToPage(index + 1);
     }
