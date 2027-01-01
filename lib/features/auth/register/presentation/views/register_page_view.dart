@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:movies_app/core/services/service_locator.dart';
 import 'package:movies_app/extensions/app_build_context_extension.dart';
 
 import '../../../../../core/utils/app_assets.dart';
+import '../../../manager/register_cubit.dart';
+import '../../data/repos/register_repo_impl.dart';
 import '../widgets/register_page_view_body.dart';
 
 class RegisterPageView extends StatelessWidget {
@@ -28,7 +32,13 @@ class RegisterPageView extends StatelessWidget {
           ),
         ),
       ),
-      body: SafeArea(child: RegisterPageViewBody()),
+      body: SafeArea(
+        child: BlocProvider(
+          create: (context) =>
+              RegisterCubit(registerRepoImpl: getIt<RegisterRepoImpl>()),
+          child: RegisterPageViewBody(),
+        ),
+      ),
     );
   }
 }

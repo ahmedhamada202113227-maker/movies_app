@@ -6,6 +6,7 @@ class SnackBarWidget {
     required BuildContext context,
     required AnimatedSnackBarType animatedSnackBarType,
     required String massage,
+    // Navigator? navigator,
   }) {
     AnimatedSnackBar.material(
       massage,

@@ -29,6 +29,7 @@ class CustomTextField extends StatelessWidget {
     this.validator,
     this.onChange,
     this.contentPadding,
+    this.onSaved,
   });
   final int? maxLines;
   final TextStyle? textStyle;
@@ -51,6 +52,7 @@ class CustomTextField extends StatelessWidget {
   final Validator? validator;
   final OnChange? onChange;
   final EdgeInsetsGeometry? contentPadding;
+  final void Function(String?)? onSaved;
 
   @override
   Widget build(BuildContext context) {
@@ -93,9 +95,16 @@ class CustomTextField extends StatelessWidget {
                 ? context.colorScheme.scrim
                 : context.colorScheme.shadow,
           ),
-
+      onSaved: onSaved,
       controller: controller,
-      validator: validator,
+      validator:
+          validator ??
+          (value) {
+            if (value == null || value.isEmpty) {
+              return 'This field is required';
+            }
+            return null;
+          },
       onChanged: onChange,
       maxLines: maxLines ?? 1,
       cursorHeight: cursorHeight ?? 20,
@@ -105,10 +114,9 @@ class CustomTextField extends StatelessWidget {
       keyboardType: textInputType ?? .text,
       obscureText: obscureText ?? false,
       obscuringCharacter: obscuringCharacter ?? '*',
-
       decoration: InputDecoration(
         contentPadding: contentPadding,
-        hoverColor: hoverColor ?? context.colorScheme.primary.withAlpha(80),
+        hoverColor: hoverColor ?? context.colorScheme.primary.withAlpha(20),
         hintText: hintTxt,
         hintStyle: hintStyle,
         labelText: labelTxt,

@@ -14,14 +14,14 @@ class RegisterCubit extends Cubit<RegisterState> {
     required String name,
     required String email,
     required String password,
-    required String phone,
+    required String photoUrl,
   }) async {
     emit(RegisterLoading());
     var result = await registerRepoImpl.createNewAccount(
       name: name,
       email: email,
       password: password,
-      phone: phone,
+      photoUrl: photoUrl,
     );
     result.fold(
       (failure) => emit(RegisterFailer(message: failure.massage)),

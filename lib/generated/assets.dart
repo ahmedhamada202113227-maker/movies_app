@@ -15,121 +15,54 @@ class Assets {
 class $AssetsGenIcons {
   const $AssetsGenIcons();
 
-  final AssetGenImage arrowBackIcon = const AssetGenImage(
-    'assets/icons/arrow_back_icon.png',
-  );
-  final AssetGenImage arrowBackIcon2 = const AssetGenImage(
-    'assets/icons/arrow_back_icon_2.png',
-  );
-  final AssetGenImage emailTextFieldIcon = const AssetGenImage(
-    'assets/icons/email_text_field_icon.png',
-  );
-  final AssetGenImage favoriteIcon = const AssetGenImage(
-    'assets/icons/favorite_icon.png',
-  );
-  final AssetGenImage googleIcon = const AssetGenImage(
-    'assets/icons/google_icon.png',
-  );
-  final AssetGenImage homeNavBarIcon = const AssetGenImage(
-    'assets/icons/home_nav_bar_icon.png',
-  );
-  final AssetGenImage movieTimeIcon = const AssetGenImage(
-    'assets/icons/movie_time_icon.png',
-  );
-  final AssetGenImage nameTextFieldIcon = const AssetGenImage(
-    'assets/icons/name_text_field_icon.png',
-  );
-  final AssetGenImage phoneTextFieldIcon = const AssetGenImage(
-    'assets/icons/phone_text_field_icon.png',
-  );
-  final AssetGenImage playMovieIcon = const AssetGenImage(
-    'assets/icons/play_movie_icon.png',
-  );
-  final AssetGenImage profileNavBarIcon = const AssetGenImage(
-    'assets/icons/profile_nav_bar_icon.png',
-  );
-  final AssetGenImage saveIcon = const AssetGenImage(
-    'assets/icons/save_icon.png',
-  );
-  final AssetGenImage searchNavBarIcon = const AssetGenImage(
-    'assets/icons/search_nav_bar_icon.png',
-  );
-  final AssetGenImage starMovieIcon = const AssetGenImage(
-    'assets/icons/star_movie_icon.png',
-  );
-  final AssetGenImage visabilityTextFieldIcon = const AssetGenImage(
-    'assets/icons/visability_text_field_icon.png',
-  );
-  final AssetGenImage watchListIcon = const AssetGenImage(
-    'assets/icons/watch_list_icon.png',
-  );
+  final AssetGenImage arrowBackIcon = const AssetGenImage('assets/icons/arrow_back_icon.png');
+  final AssetGenImage arrowBackIcon2 = const AssetGenImage('assets/icons/arrow_back_icon_2.png');
+  final AssetGenImage emailTextFieldIcon = const AssetGenImage('assets/icons/email_text_field_icon.png');
+  final AssetGenImage favoriteIcon = const AssetGenImage('assets/icons/favorite_icon.png');
+  final AssetGenImage googleIcon = const AssetGenImage('assets/icons/google_icon.png');
+  final AssetGenImage homeNavBarIcon = const AssetGenImage('assets/icons/home_nav_bar_icon.png');
+  final AssetGenImage movieTimeIcon = const AssetGenImage('assets/icons/movie_time_icon.png');
+  final AssetGenImage nameTextFieldIcon = const AssetGenImage('assets/icons/name_text_field_icon.png');
+  final AssetGenImage phoneTextFieldIcon = const AssetGenImage('assets/icons/phone_text_field_icon.png');
+  final AssetGenImage playMovieIcon = const AssetGenImage('assets/icons/play_movie_icon.png');
+  final AssetGenImage profileNavBarIcon = const AssetGenImage('assets/icons/profile_nav_bar_icon.png');
+  final AssetGenImage saveIcon = const AssetGenImage('assets/icons/save_icon.png');
+  final AssetGenImage searchNavBarIcon = const AssetGenImage('assets/icons/search_nav_bar_icon.png');
+  final AssetGenImage starMovieIcon = const AssetGenImage('assets/icons/star_movie_icon.png');
+  final AssetGenImage visabilityTextFieldIcon = const AssetGenImage('assets/icons/visability_text_field_icon.png');
+  final AssetGenImage watchListIcon = const AssetGenImage('assets/icons/watch_list_icon.png');
 }
 
 class $AssetsGenImages {
   const $AssetsGenImages();
 
   final AssetGenImage arLang = const AssetGenImage('assets/images/ar_lang.png');
-  final AssetGenImage availableNow = const AssetGenImage(
-    'assets/images/available_now.png',
-  );
-  final AssetGenImage avatarChoice1 = const AssetGenImage(
-    'assets/images/avatar_choice_1.png',
-  );
-  final AssetGenImage avatarChoice2 = const AssetGenImage(
-    'assets/images/avatar_choice_2.png',
-  );
-  final AssetGenImage avatarChoice3 = const AssetGenImage(
-    'assets/images/avatar_choice_3.png',
-  );
-  final AssetGenImage avatarChoice4 = const AssetGenImage(
-    'assets/images/avatar_choice_4.png',
-  );
-  final AssetGenImage avatarChoice5 = const AssetGenImage(
-    'assets/images/avatar_choice_5.png',
-  );
-  final AssetGenImage avatarChoice6 = const AssetGenImage(
-    'assets/images/avatar_choice_6.png',
-  );
-  final AssetGenImage avatarChoice7 = const AssetGenImage(
-    'assets/images/avatar_choice_7.png',
-  );
-  final AssetGenImage emptyList = const AssetGenImage(
-    'assets/images/empty_list.png',
-  );
+  final AssetGenImage availableNow = const AssetGenImage('assets/images/available_now.png');
+  final AssetGenImage avatarChoice1 = const AssetGenImage('assets/images/avatar_choice_1.png');
+  final AssetGenImage avatarChoice2 = const AssetGenImage('assets/images/avatar_choice_2.png');
+  final AssetGenImage avatarChoice3 = const AssetGenImage('assets/images/avatar_choice_3.png');
+  final AssetGenImage avatarChoice4 = const AssetGenImage('assets/images/avatar_choice_4.png');
+  final AssetGenImage avatarChoice5 = const AssetGenImage('assets/images/avatar_choice_5.png');
+  final AssetGenImage avatarChoice6 = const AssetGenImage('assets/images/avatar_choice_6.png');
+  final AssetGenImage avatarChoice7 = const AssetGenImage('assets/images/avatar_choice_7.png');
+  final AssetGenImage emptyList = const AssetGenImage('assets/images/empty_list.png');
   final AssetGenImage enLang = const AssetGenImage('assets/images/en_lang.png');
-  final AssetGenImage forgetPassword = const AssetGenImage(
-    'assets/images/forget_password.png',
-  );
-  final AssetGenImage letsStart = const AssetGenImage(
-    'assets/images/lets_start.png',
-  );
-  final AssetGenImage onboarding1 = const AssetGenImage(
-    'assets/images/onboarding1.png',
-  );
-  final AssetGenImage onboarding2 = const AssetGenImage(
-    'assets/images/onboarding2.png',
-  );
-  final AssetGenImage onboarding3 = const AssetGenImage(
-    'assets/images/onboarding3.png',
-  );
-  final AssetGenImage onboarding4 = const AssetGenImage(
-    'assets/images/onboarding4.png',
-  );
-  final AssetGenImage routeLogo = const AssetGenImage(
-    'assets/images/route_logo.png',
-  );
-  final AssetGenImage splashLogo = const AssetGenImage(
-    'assets/images/splash_logo.png',
-  );
-  final AssetGenImage watchNow = const AssetGenImage(
-    'assets/images/watch_now.png',
-  );
+  final AssetGenImage forgetPassword = const AssetGenImage('assets/images/forget_password.png');
+  final AssetGenImage letsStart = const AssetGenImage('assets/images/lets_start.png');
+  final AssetGenImage onboarding1 = const AssetGenImage('assets/images/onboarding1.png');
+  final AssetGenImage onboarding2 = const AssetGenImage('assets/images/onboarding2.png');
+  final AssetGenImage onboarding3 = const AssetGenImage('assets/images/onboarding3.png');
+  final AssetGenImage onboarding4 = const AssetGenImage('assets/images/onboarding4.png');
+  final AssetGenImage routeLogo = const AssetGenImage('assets/images/route_logo.png');
+  final AssetGenImage splashLogo = const AssetGenImage('assets/images/splash_logo.png');
+  final AssetGenImage watchNow = const AssetGenImage('assets/images/watch_now.png');
 }
 
 class AssetGenImage {
   const AssetGenImage(this._assetName, {this.size, this.flavors = const {}});
 
   final String _assetName;
+
 
   final Size? size;
   final Set<String> flavors;
@@ -187,8 +120,15 @@ class AssetGenImage {
     );
   }
 
-  ImageProvider provider({AssetBundle? bundle, String? package}) {
-    return AssetImage(_assetName, bundle: bundle, package: package);
+  ImageProvider provider({
+    AssetBundle? bundle,
+    String? package,
+  }) {
+    return AssetImage(
+      _assetName,
+      bundle: bundle,
+      package: package,
+    );
   }
 
   Widget custom({
@@ -200,8 +140,9 @@ class AssetGenImage {
       builder: (context) => builder(context, _assetName),
     );
   }
-
+  
   String get path => _assetName;
 
   String get keyName => _assetName;
 }
+

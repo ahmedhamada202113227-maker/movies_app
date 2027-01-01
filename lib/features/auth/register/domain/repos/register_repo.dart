@@ -8,6 +8,6 @@ abstract class RegisterRepo {
     required String name,
     required String email,
     required String password,
-    required String phone,
+    required String photoUrl,
   });
 }

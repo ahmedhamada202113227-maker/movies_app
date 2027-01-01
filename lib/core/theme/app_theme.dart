@@ -218,9 +218,24 @@ class AppTheme {
         fontSize: 16,
         fontWeight: .w400,
       ),
-      contentPadding: EdgeInsets.symmetric(horizontal: 3),
+      contentPadding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
       prefixIconColor: appColorsTheme.disable,
       suffixIconColor: appColorsTheme.disable,
+      errorStyle: TextStyle(
+        color: appColorsTheme.error,
+        fontWeight: .w300,
+        fontSize: 12,
+        height: 1.25,
+        letterSpacing: 0.2,
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12.0),
+        borderSide: BorderSide(color: appColorsTheme.error, width: 2),
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(12.0),
+        borderSide: BorderSide(color: appColorsTheme.error, width: 2),
+      ),
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(12.0),
         borderSide: BorderSide(color: appColorsTheme.disable, width: 1),

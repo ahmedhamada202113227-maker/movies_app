@@ -3,13 +3,13 @@ class UserEntity {
   final String userName;
   final String userEmail;
   final String userPassword;
-  final String userPhone;
+  final String userPhotoUrl;
 
   UserEntity({
     // required this.userId,
     required this.userName,
     required this.userEmail,
     required this.userPassword,
-    required this.userPhone,
+    required this.userPhotoUrl,
   });
 }

@@ -7,7 +7,7 @@ class UserModel extends UserEntity {
     required super.userName,
     required super.userEmail,
     required super.userPassword,
-    required super.userPhone,
+    required super.userPhotoUrl,
   });
 
   factory UserModel.fromFirebaseAuth(User user) {
@@ -15,7 +15,7 @@ class UserModel extends UserEntity {
       userName: user.displayName ?? '',
       userEmail: user.email ?? '',
       userPassword: user.uid,
-      userPhone: user.phoneNumber ?? '',
+      userPhotoUrl: user.photoURL ?? '',
     );
   }
 }
